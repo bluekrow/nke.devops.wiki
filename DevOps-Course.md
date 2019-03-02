@@ -1,7 +1,7 @@
 # DevOps - Linux Professional Institute Certification
 ## Master Jedi
-Kenneth Peiruza
-Mail: kenneth.peiruza@pue.es
+Kenneth Peiruza  
+Mail: kenneth.peiruza@pue.es  
 Github: https://github.com/kpeiruza
 
 ## Intro
