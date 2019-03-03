@@ -43,10 +43,15 @@ Kenneth Peiruza
   - Requisito funcional del sábado por la mañana: TIG funcionando.
 - Resources
   - [Docker troubleshooting Etherpad](https://lpic-devops.pad.floss.cat/p/docker-troubleshooting)
-  - [ELK Etherpad](ELK https://lpic-devops.pad.floss.cat/p/ELK)
+  - [ELK Etherpad](https://lpic-devops.pad.floss.cat/p/ELK)
   - [Prometheus + Grafana info](https://stefanprodan.com/2017/docker-swarm-instrumentation-with-prometheus/)
 ### Session 05
 - Resources
   - [Vagrant Etherpad](https://lpic-devops.pad.floss.cat/p/vagrant)
-  - [Packer](https://lpic-devops.pad.floss.cat/p/packer)
-  - [Ansible](https://lpic-devops.pad.floss.cat/p/ansible)
+  - [Packer Etherpad](https://lpic-devops.pad.floss.cat/p/packer)
+  - [Ansible Etherpad](https://lpic-devops.pad.floss.cat/p/ansible)
+### Session 06
+- Resources
+  - [GIT Etherpad](https://lpic-devops.pad.floss.cat/p/GIT)
+  - [Docker Machine Etherpad](https://lpic-devops.pad.floss.cat/p/docker-machine)
+  - [Prometheus Etherpad](https://lpic-devops.pad.floss.cat/p/prometheus)
