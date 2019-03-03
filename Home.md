@@ -1,8 +1,8 @@
 # DevOps - Linux Professional Institute Certification
 ## Master Jedi
 Kenneth Peiruza  
-Mail: kenneth.peiruza@pue.es  
-Github: https://github.com/kpeiruza
+:email: kenneth.peiruza@pue.es  
+:octocat: https://github.com/kpeiruza
 
 ## Intro
 - [Objetivos (index)](https://www.lpi.org/our-certifications/exam-701-objectives)
