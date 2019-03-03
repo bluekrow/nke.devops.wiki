@@ -15,8 +15,11 @@ Kenneth Peiruza
   - [DevOps Microservices & Cloud](https://docs.google.com/presentation/d/1haMNMBrQzLHunsWnSXNQhxtS8XEoo5KbPRkSzpLIWsY)
   - [Docker info](https://github.com/veggiemonk/awesome-docker)
   - [Interesting tools to check](Interesting-Tools)
-  - [Miguel Notes](https://miguelangel.torresegea.es/wiki/info:cursos:pue:devops)
-## Padawan GitHubs
+  - [CNCF](https://www.cncf.io/) is an open source software foundation dedicated to making cloud native computing universal and sustainable.
+  - [12 Factor](https://12factor.net)
+  - [Pets vs Cattle DevOps concept](https://medium.com/@Joachim8675309/devops-concepts-pets-vs-cattle-2380b5aab313)
+## Padawan Resources
 - [Vando](https://github.com/sirvandod)
 - [Nino](https://github.com/bluekrow/nke.devops)
 - [MateBCN](https://github.com/matebcn/pue-git)
+- [Miguel Notes](https://miguelangel.torresegea.es/wiki/info:cursos:pue:devops)
