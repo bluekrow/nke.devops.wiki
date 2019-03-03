@@ -7,7 +7,7 @@ Kenneth Peiruza
 ## Intro
 - [Objectives (LPIC Exam 701)](https://www.lpi.org/our-certifications/exam-701-objectives)
 ## Content
-- Sessions objectives and resources [here](DevOps-Course-Sessions)
+- [Sessions objectives and resources](DevOps-Course-Sessions)
 - [FAQ](FAQ)
 ## Resources
   - [What you need to know about docker](https://www.packtpub.com/packt/free-ebook/what-you-need-know-about-docker)
