@@ -16,7 +16,7 @@ Kenneth Peiruza
   - [Docker info](https://github.com/veggiemonk/awesome-docker)
   - [Interesting tools to check](Interesting-Tools)
   - [CNCF](https://www.cncf.io/) is an open source software foundation dedicated to making cloud native computing universal and sustainable.
-  - [12 Factor](https://12factor.net)
+  - [12 Factor App](https://12factor.net) is a methodology for building software-as-a-service apps 
   - [Pets vs Cattle DevOps concept](https://medium.com/@Joachim8675309/devops-concepts-pets-vs-cattle-2380b5aab313)
 ## Padawan Resources
 - [Vando](https://github.com/sirvandod)
