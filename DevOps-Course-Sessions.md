@@ -35,4 +35,9 @@
 - Resources
   - [GIT Etherpad](https://lpic-devops.pad.floss.cat/p/GIT)
   - [Docker Machine Etherpad](https://lpic-devops.pad.floss.cat/p/docker-machine)
+### Session 07
+- Resources
   - [Prometheus Etherpad](https://lpic-devops.pad.floss.cat/p/prometheus)
+  - [Operaciones IT & Seguridad](https://lpic-devops.pad.floss.cat/p/operaciones-it-seguridad)
+  - [Logging Syslog, Logstash & Filebeat](https://lpic-devops.pad.floss.cat/p/syslog-logstash-filebeat)
+  - [Kubernetes](https://lpic-devops.pad.floss.cat/p/k8s)
